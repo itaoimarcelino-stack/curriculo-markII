@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Currículo - Italo </title>
+
+    <style>
+        body {
+            margin: 0;
+            background: #2f4fa3;
+            /* fundo azul */
+            font-family: Arial, sans-serif;
+        }
+
+        /* caixa central */
+        .curriculo {
+            max-width: 900px;
+            width: 90%;
+            margin: 60px auto;
+            background: white;
+            display: flex;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.9);
+            overflow: hidden;
+        }
+
+        /* coluna esquerda */
+        .esquerda {
+            width: 35%;
+            background: #f0f0f0;
+            padding: 30px;
+        }
+
+        /* coluna direita */
+        .direita {
+            width: 65%;
+            padding: 30px;
+        }
+
+        h1 {
+            margin-top: 0;
+        }
+
+        h2 {
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        section {
+            margin-bottom: 25px;
+        }
+
+        p {
+            line-height: 1.5;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        .formacao-item {
+            margin-bottom: 15px;
+        }
+
+        .formacao-item p {
+            margin: 2px 0;
+        }
+
+        .faculdade {
+            color: #555;
+        }
+
+        @media (max-width: 768px) {
+            .curriculo {
+                flex-direction: column;
+            }
+
+            .esquerda {
+                width: 100%;
+            }
+
+            .direita {
+                width: 100%;
+            }
+
+            *{
+                box-sizing: border-box;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="curriculo">
+
+        <div class="esquerda">
+
+            <h1>Italo Marcelino da Silva </h1>
+            <p>Estudante de tecnologia </p>
+
+            <section>
+                <h2>Contato</h2>
+                <p>Email: itaoimarcelino@gmail.com</p>
+                <p>Telefone: (31) 99883-1822</p>
+                <p>Cidade: Coronel Fabriciano</p>
+                <p>CEP: 35171-291</p>
+            </section>
+
+            <section>
+                <h2>Sobre mim</h2>
+                <p>
+                    Estudante de tecnologia com interesse em programação,
+                    desenvolvimento web e banco de dados.
+                    Busco oportunidades para desenvolver minhas habilidades.
+                </p>
+            </section>
+
+        </div>
+
+
+        <div class="direita">
+            <section>
+                <h2>Formação</h2>
+
+                <div class="formacao-item">
+                    <p>Bacharelando Sistemas de Informação, 3º periodo</p>
+                    <p class="faculdade">Unileste</p>
+                </div>
+
+                <div class="formacao-item">
+                    <p>Cursando Técnico em Informática</p>
+                    <p class="faculdade">Unicorp Tec escola técnica</p>
+                </div>
+
+                <div class="formacao-item">
+                    <p>Atualmente aprendendo Javascript e TypeScript - front-end e back-end
+                        (Full Stack) - Node, Express, noSQL, React, hooks, Redux, Design
+                        Patterns</p>
+                    <p class="faculdade">Udemy</p>
+                </div>
+
+            </section>
+
+
+            <section>
+                <h2>Habilidades</h2>
+                <ul>
+                    <li>Pacote office</li>
+                    <li>Lógica de programação</li>
+                    <li>Estrutura de dados em java</li>
+                    <li>Conhecimento intermediário em java</li>
+                    <li>Noçoes de manutenção de hardware e software</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Experiência</h2>
+                <p>Apoio técnico na solução de problemas simples de hardware e software
+                    no ambiente de trabalho.</p>
+            </section>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
